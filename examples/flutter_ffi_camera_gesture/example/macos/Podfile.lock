@@ -1,0 +1,46 @@
+PODS:
+  - camera_macos (0.0.1):
+    - FlutterMacOS
+  - flutter_ffi_camera_gesture (0.0.1):
+    - FlutterMacOS
+  - flutter_litert (0.0.1):
+    - FlutterMacOS
+  - FlutterMacOS (1.0.0)
+  - hand_detection (2.2.0):
+    - FlutterMacOS
+  - pose_detection (3.0.0):
+    - FlutterMacOS
+
+DEPENDENCIES:
+  - camera_macos (from `Flutter/ephemeral/.symlinks/plugins/camera_macos/macos`)
+  - flutter_ffi_camera_gesture (from `Flutter/ephemeral/.symlinks/plugins/flutter_ffi_camera_gesture/macos`)
+  - flutter_litert (from `Flutter/ephemeral/.symlinks/plugins/flutter_litert/macos`)
+  - FlutterMacOS (from `Flutter/ephemeral`)
+  - hand_detection (from `Flutter/ephemeral/.symlinks/plugins/hand_detection/macos`)
+  - pose_detection (from `Flutter/ephemeral/.symlinks/plugins/pose_detection/macos`)
+
+EXTERNAL SOURCES:
+  camera_macos:
+    :path: Flutter/ephemeral/.symlinks/plugins/camera_macos/macos
+  flutter_ffi_camera_gesture:
+    :path: Flutter/ephemeral/.symlinks/plugins/flutter_ffi_camera_gesture/macos
+  flutter_litert:
+    :path: Flutter/ephemeral/.symlinks/plugins/flutter_litert/macos
+  FlutterMacOS:
+    :path: Flutter/ephemeral
+  hand_detection:
+    :path: Flutter/ephemeral/.symlinks/plugins/hand_detection/macos
+  pose_detection:
+    :path: Flutter/ephemeral/.symlinks/plugins/pose_detection/macos
+
+SPEC CHECKSUMS:
+  camera_macos: c2603f5eed16f05076cf17e12030d2ce55a77839
+  flutter_ffi_camera_gesture: 03f66ba8c49095c62f9a6669a66310d8088738c3
+  flutter_litert: d373b5886c710df23d03e39eafae724ab3bca9b0
+  FlutterMacOS: d0db08ddef1a9af05a5ec4b724367152bb0500b1
+  hand_detection: 4f63e8ce2737ded3de0cb7ce4c09ad59bb58ad06
+  pose_detection: a8ccc263a7f1998095e68b1e7e9c60a22a9eed6f
+
+PODFILE CHECKSUM: 89c84cf5c2351c1e554c6dea18d31a879fc3a19e
+
+COCOAPODS: 1.16.2
